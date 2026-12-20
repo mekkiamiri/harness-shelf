@@ -1,0 +1,14 @@
+{
+  "name": "agent-skills-addons",
+  "owner": { "name": "Mekki Amiri", "url": "https://github.com/mekkiamiri" },
+  "metadata": {
+    "description": "Community add-ons around Agent Skills (addyosmani/agent-skills): user-side settings, never a copy of the skills."
+  },
+  "plugins": [
+    {
+      "name": "agent-skills-setup",
+      "source": "./plugins/agent-skills-setup",
+      "description": "Pick the model of each Agent Skills step and the folder of its documents, once, from a command. No defaults, no file to write."
+    }
+  ]
+}
