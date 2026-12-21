@@ -18,8 +18,8 @@ There are **no defaults**. Until you configure it, the plugin changes nothing an
 Agent Skills must be installed. Then:
 
 ```
-/plugin marketplace add mekkiamiri/agent-skills-addons
-/plugin install agent-skills-setup@agent-skills-addons
+/plugin marketplace add mekkiamiri/harness-shelf
+/plugin install agent-skills-setup@harness-shelf
 /reload-plugins
 ```
 

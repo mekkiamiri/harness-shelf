@@ -8,5 +8,5 @@
   - Vérif : test de `show` sur réglages vides et remplis
 - [x] T4 Manifestes, marketplace.json, README, LICENSE MIT, CHANGELOG
   - Vérif : `claude plugin validate`, aucun motif interdit, messages de commit sans nom d outil d IA
-- [ ] T5 Publication : dépôt public mekkiamiri/agent-skills-addons, push
-  - Vérif : `/plugin marketplace add mekkiamiri/agent-skills-addons` puis install
+- [x] T5 Publication : dépôt public mekkiamiri/harness-shelf, push
+  - Vérif : `/plugin marketplace add mekkiamiri/harness-shelf` puis install

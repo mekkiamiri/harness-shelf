@@ -29,15 +29,15 @@ Users: developers who already use Agent Skills and want their own model and fold
 - Plugin for the agent CLI's plugin system, built on its mods API (`hooks/hooks.json` → `hooks/register.ts`).
 - TypeScript, no runtime dependency.
 - Settings kept with the mods API key-value store (`$.store`): a JSON file owned by the plugin under the CLI's own configuration directory. The developer never edits or creates a file.
-- Marketplace: a new public GitHub repository, `mekkiamiri/agent-skills-addons`, with `.claude-plugin/marketplace.json`.
+- Marketplace: the public GitHub repository `mekkiamiri/harness-shelf`, the owner's marketplace for all his public plugins, with `.claude-plugin/marketplace.json`.
 
 ## Commands
 
 ```
 Validate: claude plugin validate plugins/agent-skills-setup
 Test:     claude plugin test plugins/agent-skills-setup
-Install:  /plugin marketplace add mekkiamiri/agent-skills-addons
-          /plugin install agent-skills-setup@agent-skills-addons
+Install:  /plugin marketplace add mekkiamiri/harness-shelf
+          /plugin install agent-skills-setup@harness-shelf
 Use:      /agent-skills-setup            (menu: show, models, folder, project, reset)
 ```
 
@@ -151,7 +151,7 @@ Small pure functions, named exports, no comments, no classes, English identifier
 
 ## Decisions
 
-- Name: plugin `agent-skills-setup`, marketplace repository `agent-skills-addons` (owner can rename before announcing).
+- Name: plugin `agent-skills-setup`, in the marketplace `harness-shelf`, which holds all the owner's public plugins (renamed from `agent-skills-addons` on 2026-12-21).
 - Information display: the status line while a step runs, and one notification-bar line when not configured. The mods API has no severity level; these two surfaces are neutral.
 - Project scope is kept in the same store, keyed by the project root, so nothing is written in the repository. A team cannot share settings through the repository in V1.
 

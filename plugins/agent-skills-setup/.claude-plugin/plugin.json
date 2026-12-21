@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "description": "Pick the model of each Agent Skills step and the folder of its documents, once, from a command.",
   "author": { "name": "Mekki Amiri" },
-  "homepage": "https://github.com/mekkiamiri/agent-skills-addons",
-  "repository": "https://github.com/mekkiamiri/agent-skills-addons",
+  "homepage": "https://github.com/mekkiamiri/harness-shelf",
+  "repository": "https://github.com/mekkiamiri/harness-shelf",
   "license": "MIT",
   "keywords": ["agent-skills", "models", "workflow"]
 }

@@ -1,19 +1,19 @@
-# agent-skills-addons
+# harness-shelf
 
-Community add-ons around [Agent Skills](https://github.com/addyosmani/agent-skills). They adjust how Agent Skills runs on your machine; they never copy or change the skills.
+A shelf of small, tested plugins for AI coding agents, one per need. Pick the ones you want; each plugin has its own README.
 
 | Plugin | What it does |
 |---|---|
-| [agent-skills-setup](plugins/agent-skills-setup) | Pick the model of each Agent Skills step and the folder of its documents, once, from a command. No defaults, no file to write. |
+| [agent-skills-setup](plugins/agent-skills-setup) | Pick the model of each [Agent Skills](https://github.com/addyosmani/agent-skills) step and the folder of its documents, once, from a command. No defaults, no file to write. |
 
 ## Install
 
 ```
-/plugin marketplace add mekkiamiri/agent-skills-addons
-/plugin install agent-skills-setup@agent-skills-addons
+/plugin marketplace add mekkiamiri/harness-shelf
+/plugin install agent-skills-setup@harness-shelf
 ```
 
-Not affiliated with the Agent Skills project.
+Plugins that work around another project (such as Agent Skills) are community add-ons, not affiliated with that project.
 
 ## License
 

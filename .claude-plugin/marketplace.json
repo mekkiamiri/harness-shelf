@@ -1,8 +1,11 @@
 {
-  "name": "agent-skills-addons",
-  "owner": { "name": "Mekki Amiri", "url": "https://github.com/mekkiamiri" },
+  "name": "harness-shelf",
+  "owner": {
+    "name": "Mekki Amiri",
+    "url": "https://github.com/mekkiamiri"
+  },
   "metadata": {
-    "description": "Community add-ons around Agent Skills (addyosmani/agent-skills): user-side settings, never a copy of the skills."
+    "description": "Mekki Amiri's public plugins for AI coding agents: small, tested tools for developers."
   },
   "plugins": [
     {
